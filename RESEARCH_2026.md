@@ -22,3 +22,14 @@ Scope: official docs, papers, reputable web only. No dark web / illicit sources.
 
 ## Applied here
 Skills created encode: Reflexion lessons + Voyager crystallization + external-evaluator verification; vortex graph = project namespaces + temporal edges (Graphiti) + four-tier memory (Letta/Mem0 taxonomy); progressive-disclosure SKILL.md format; watchdog/rollback/circuit-breaker self-healing; realtime visibility + intent alignment; MEV realtime verification (live reserves, funnel counters, simulation gate, realized-profit proof).
+
+## Addendum — deep research agent (2026-12-16)
+- Agent Skills spec (updated 2026-08-04): https://agentskills.io/specification — name matches directory, description=trigger, progressive disclosure, references one level deep.
+- MCP architecture: https://modelcontextprotocol.io/docs/draft/learn/architecture — Tools/Resources/Prompts, elicitation, progress/notifications, subscriptions.
+- Anthropic Building Effective Agents: workflows vs agents, prompt chaining/routing/parallelization/orchestrator-workers/evaluator-optimizer.
+- LangGraph checkpointers: https://docs.langchain.com/oss/javascript/langgraph/checkpointers — super-step snapshots, resume/time-travel, pending writes preserved.
+- Zep temporal KG arXiv:2501.13956 https://arxiv.org/html/2501.13956 — episode/semantic/community tiers, bi-temporal edges, invalidation not deletion. Note: "vortex" is our typed hub pattern, not an external standard.
+- Letta sleep-time compute: https://www.letta.com/blog/sleep-time-compute/ — async consolidation off latency path.
+- OpenAI Agents SDK HITL: https://openai.github.io/openai-agents-js/guides/human-in-the-loop/ — needsApproval interruptions, fail-closed malformed args, serialized RunState resume.
+- Intent science arXiv:2604.25000 — intent compilation, closure gaps, delegation envelope.
+- MEV: Flashbots mev_simBundle https://docs.flashbots.net/flashbots-mev-share/searchers/debugging ; Tenderly bundle simulation block semantics https://docs.tenderly.co/node-rpc/guides/simulate-bundle-json-rpc ; 1inch Fusion intent/Dutch auction/resolver https://help.1inch.com/en/articles/6796085-what-is-1inch-fusion-and-how-does-it-work
